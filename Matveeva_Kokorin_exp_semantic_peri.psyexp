@@ -1,0 +1,1485 @@
+﻿<?xml version="1.0" ?>
+<PsychoPy2experiment encoding="utf-8" version="2026.2.5">
+  <Settings>
+    <Param val="use prefs" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="'data/' + expInfo['participant'] + '_' + expName + '_' + expInfo['date']" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
+    <Param val="{'participant': 'f&quot;{randint(0, 999999):06.0f}&quot;'}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="[]" valType="list" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="False" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="True" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="True" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="False" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="height" valType="str" updates="None" name="Units"/>
+    <Param val="" valType="str" updates="None" name="Use version"/>
+    <Param val="(1024, 768)" valType="list" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="float" valType="str" updates="None" name="clockFormat"/>
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority"/>
+    <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+    <Param val="dkl" valType="str" updates="None" name="colorSpace"/>
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel"/>
+    <Param val="Matveeva_Kokorin_exp_semantic_peri" valType="str" updates="None" name="expName"/>
+    <Param val="" valType="str" updates="None" name="expVersion"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="" valType="code" updates="None" name="frameRate"/>
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg"/>
+    <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="info" valType="code" updates="None" name="logging level"/>
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
+    <Param val="['MIDDLE_BUTTON']" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.1" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="0" valType="code" updates="None" name="runMode"/>
+    <Param val="False" valType="bool" updates="None" name="rush"/>
+    <Param val="time" valType="str" updates="None" name="sortColumns"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="begin">
+      <RoutineSettingsComponent name="begin" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="begin" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="configuration_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="// ---- run without Pavlovia: use local copies of two files that Builder points at pavlovia.org ----&amp;#10;(function () {&amp;#10;  if (/pavlovia\.org$/.test(window.location.hostname)) { return; }&amp;#10;  const localCopies = {&amp;#10;    'https://pavlovia.org/assets/default/default.png': 'default.png',&amp;#10;    'https://cdnjs.cloudflare.com/ajax/libs/seedrandom/3.0.1/seedrandom.min.js': 'vendor/seedrandom.min.js'&amp;#10;  };&amp;#10;  const proto = core.ServerManager.prototype;&amp;#10;  const original = proto.prepareResources;&amp;#10;  proto.prepareResources = function (resources, ...rest) {&amp;#10;    const fixed = (resources || []).map((r) =&gt;&amp;#10;      (r &amp;&amp; localCopies[r.path]) ? Object.assign({}, r, { path: localCopies[r.path] }) : r);&amp;#10;    return original.call(this, fixed, ...rest);&amp;#10;  };&amp;#10;})();" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="// Download the webgazer library and re-download seedrandom.js (since webgazer&amp;#10;// overrides it with a version that conflicts with PsychoJS)&amp;#10;psychoJS.serverManager.prepareResources([&amp;#10;  { name: 'webgazer.js', path: 'js/webgazer-2.0.1.tp.js' },&amp;#10;  { name: 'seedrandom.js', path: 'https://cdnjs.cloudflare.com/ajax/libs/seedrandom/3.0.1/seedrandom.min.js' }&amp;#10;]);&amp;#10;// Initialize x and y arrays; we use these to calculate running averages of &amp;#10;// current gaze position; the longer the window, the slower, but more fluent&amp;#10;// the updates&amp;#10;let averagingWindow = 10;&amp;#10;window.xGazes = new Array(averagingWindow ).fill(0);&amp;#10;window.yGazes = new Array(averagingWindow ).fill(0);&amp;#10;// Timestamp for last time eyes exited validation box&amp;#10;window.eyesExitedTimestamp= (new Date).getTime();&amp;#10;// No. of ms to keep webcam thumbnail visible after eyes returned into validation box&amp;#10;window.eyesReturnedDelay = 3&amp;#10;// ---- gaze recording helpers (do not change) ----&amp;#10;// gazeStart() begins collecting gaze points, gazeStop('column') saves them&amp;#10;// into the data file as a JSON list of {x, y, t}: x, y in pixels of the browser&amp;#10;// window, t in ms since gazeStart().&amp;#10;window.gazeRecording = false;&amp;#10;window.gazeBuffer = [];&amp;#10;window.gazeT0 = 0;&amp;#10;window.gazeStart = function () {&amp;#10;  window.gazeBuffer = [];&amp;#10;  window.gazeT0 = performance.now();&amp;#10;  window.gazeRecording = true;&amp;#10;};&amp;#10;window.gazeStop = function (columnName) {&amp;#10;  window.gazeRecording = false;&amp;#10;  psychoJS.experiment.addData(columnName || 'gaze_data', JSON.stringify(window.gazeBuffer));&amp;#10;  window.gazeBuffer = [];&amp;#10;};&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="// Wait for webgazer to be available, but don't override keypress&amp;#10;if (!window.hasOwnProperty('webgazer')) {&amp;#10;    continueRoutine = true;&amp;#10;}" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="configuration_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <TextComponent name="text_instuction" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_instuction" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="В этом эксперименте Вам предстоит прочитать несколько коротких отрывков текста и ответить на вопросы по ним. После появления отрывка текста на экране Вам будет дано 1,5 минуты, чтобы ознакомиться с ним. &amp;#10;&amp;#10;Внимательно прочитайте текст, когда закончите, нажмите пробел, чтобы перейти к этапу тестирования. На нем Вам необходимо будет ответить на пять вопросов по тексту. Если Вы не помните ответа на вопрос или время закончилось до того, как Вы дочитали отрывок, отмечайте наиболее вероятным вариантом. Эксперимент будет состоять из 16 проб, в каждой из которых будет отрывок текста и вопросы к нему.&amp;#10;&amp;#10;Во время эксперимента будет происходить фиксация направления взгляда, пожалуйста, постарайтесь не двигаться во время проб (движения головой, касания руками лица, покачивание ног, зевание). &amp;#10;&amp;#10;Эксперимент займет приблизительно 20 минут. Вы можете прекратить участие в любой момент без объяснения и любых негативных последствий. &amp;#10;&amp;#10;Перед началом основного эксперимента мы проведем одну тренировочную пробу.&amp;#10;&amp;#10;Если готовы продоолжить нажмите пробел&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_instr_finish" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_instr_finish" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="reading">
+      <RoutineSettingsComponent name="reading" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="reading" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_main" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_main" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="90.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$text" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_main_stop" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_main_stop" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="5.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="85.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <ImageComponent name="image_main" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$imageperif" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="image_main" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0.628, -0.244)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.256, 0.256)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="$time_imagge" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="90.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+    </Routine>
+    <Routine name="end">
+      <RoutineSettingsComponent name="end" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="end" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_final" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_final" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Благодарим за прохождение!&amp;#10;&amp;#10;Для завершения нажмите на пробел" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_final" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_final" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="test">
+      <RoutineSettingsComponent name="test" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="test" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_questions_mainpart" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_questions_mainpart" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$questions_test_main1" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_questions_main" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr1" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_questions_main" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="train_main">
+      <RoutineSettingsComponent name="train_main" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="train_main" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_ttrrr" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_ttrrr" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="90.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="В Мещёрском крае нет никаких особенных красот и богатств, кроме лесов, лугов и прозрачного воздуха. Но все же край этот обладает большой притягательной силой. Он очень скромен — так же, как картины Левитана. Но в нем, как и в этих картинах, заключена вся прелесть и все незаметное на первый взгляд разнообразие русской природы.&amp;#10;Что можно увидеть в Мещёрском крае? Цветущие или скошенные луга, сосновые боры, поемные и лесные озера, заросшие черной кугой, стога, пахнущие сухим и теплым сеном. Сено в стогах держит тепло всю зиму.&amp;#10;Мне приходилось ночевать в стогах в октябре, когда трава на рассвете покрывается инеем, как солью. Я вырывал в сене глубокую нору, залезал в нее и всю ночь спал в стогу, будто в запертой комнате. А над лугами шел холодный дождь и ветер налетал косыми ударами.&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <ImageComponent name="image_train" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="train_forest.jpg" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="image_train" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0.628, -0.244)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.256, 0.256)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="7.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="83.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <KeyboardComponent name="key_resp_train_main" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_train_main" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="5.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="85.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="gaze_train_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="// start recording gaze for this trial&amp;#10;gazeStart();" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="// save the gaze points of this trial into the column gaze_data&amp;#10;gazeStop('gaze_data');" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="gaze_train_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="train_instr">
+      <RoutineSettingsComponent name="train_instr" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="train_instr" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_instr" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_instr" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Сейчас мы проведем калибровку во время и после которой старайтесь не двигать головой, ногами, не касаться руками лица&amp;#10;&amp;#10;Постарайтесь зафиксировать положение головы, чтобы она вмещалась в квадрат, пока он не загорится зеленым. На следующем этапе эксперимента камера пропадет, если она появилась, значит вам нужно поправить положение головы. &amp;#10;В разных частях экрана будет появляться белый квадрат, вам необходимо кликать по нему мышью&amp;#10;&amp;#10;Если готовы начать, нажмите пробел" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_train_instr" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_train_instr" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="start_webgazer" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="// Show webcam thumbnail and face feedback box, but not face overlay and gaze dot&amp;#10;window.webgazer.params.showVideoPreview = true;&amp;#10;window.webgazer.params.showFaceFeedbackBox = true;&amp;#10;window.webgazer.params.showFaceOverlay = false;&amp;#10;window.webgazer.params.showGazeDot = false&amp;#10;// Start eye tracking&amp;#10;window.webgazer&amp;#10;    // Called on each eye tracking update&amp;#10;    .setGazeListener(function(data, clock) {&amp;#10;      if (data !== null) {&amp;#10;        // Remove first element from gazes array, add current gaze at the end&amp;#10;        window.xGazes.shift();&amp;#10;        window.xGazes.push(data.x);&amp;#10;        window.yGazes.shift();&amp;#10;        window.yGazes.push(data.y);&amp;#10;        // keep the point if a trial is recording&amp;#10;        if (window.gazeRecording) {&amp;#10;          window.gazeBuffer.push({x: Math.round(data.x), y: Math.round(data.y), t: Math.round(performance.now() - window.gazeT0)});&amp;#10;        }&amp;#10;       }&amp;#10;    })&amp;#10;    .begin();&amp;#10;    //.showPredictionPoints(true); &amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="// Finish routine once everything is ready&amp;#10;if (!window.webgazer.isReady() ||&amp;#10;    document.getElementById('webgazerFaceFeedbackBox') === null ||&amp;#10;    document.getElementById('webgazerVideoFeed') === null) {&amp;#10;    continueRoutine = true;&amp;#10;}" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="start_webgazer" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="train_instr_main">
+      <RoutineSettingsComponent name="train_instr_main" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="train_instr_main" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_train_inst_main" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_train_inst_main" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Сейчас мы проведем одну тренировочную пробу&amp;#10;&amp;#10;Вам будет дано 1,5 минуты, чтобы ознакомиться с отрывком текста. &amp;#10;Внимательно прочитайте текст, когда закончите, нажмите пробел, чтобы перейти к этапу тестирования. На нем необходимо будет ответить на пять вопросов по тексту, нажав на клавиатуре выбранную цифру ответа.&amp;#10;&amp;#10;Пожалуйста, постарайтесь не двигаться во время чтения текста (движения головой, касания руками лица, покачивание ног, зевание)&amp;#10;&amp;#10;После тренировки до начала основного эксперимента у вас будет возможность поменять положение тела и задать вопросы экспериментатору&amp;#10;&amp;#10;Если готовы продоолжить нажмите пробел&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="train_test">
+      <RoutineSettingsComponent name="train_test" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="train_test" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_test_question" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_test_question" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$question_test_testt" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_test_quest" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_test_quest" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="instr_main">
+      <RoutineSettingsComponent name="instr_main" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="instr_main" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_instr_main" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_instr_main" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Вы приступаете к основному этапу эксперимента&amp;#10;&amp;#10;Сейчас у вас есть возможность задать вопросы по эксперименту&amp;#10;&amp;#10;После этого мы проведем калибровку, в которой вам необходимо будет следить глазами за точкой на экране. После калибровки во время чтения отрывков текста старайтесь не двигать головой. &amp;#10;&amp;#10;Вам будет дано 1,5 минуты, чтобы ознакомиться с отрывком текста. &amp;#10;Внимательно прочитайте текст, когда закончите, нажмите пробел, чтобы перейти к этапу тестирования.&amp;#10;После чтения отрывка текста вам необходимо будет ответить на вопросы по нему, выбрав на клавиатуре нужную цифру ответа.&amp;#10;Всего будет 16 проб.&amp;#10;&amp;#10;Если готовы начать основной этап - нажмите пробел" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_instr_main" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_instr_main" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="preinstr">
+      <RoutineSettingsComponent name="preinstr" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="preinstr" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_preinstr" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_preinstr" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Если необходимо, можете коротко отдохнуть, однако старайтесь не менять положение головы" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_preinstr" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_preinstr" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="train_calibration">
+      <RoutineSettingsComponent name="train_calibration" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="train_calibration" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_2" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="здесь будет калибровка для трегировки" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="main_calibration">
+      <RoutineSettingsComponent name="main_calibration" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="main_calibration" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_3" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="здесь будет калибровка для основной части" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="test2">
+      <RoutineSettingsComponent name="test2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="test2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_questions_mainpart_2" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_questions_mainpart_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$questions_test_main2" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_questions_main_2" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr2" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_questions_main_2" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="test3">
+      <RoutineSettingsComponent name="test3" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="test3" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_questions_mainpart_3" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_questions_mainpart_3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$questions_test_main3" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_questions_main_3" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr3" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_questions_main_3" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="test4">
+      <RoutineSettingsComponent name="test4" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="test4" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_questions_mainpart_4" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_questions_mainpart_4" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$questions_test_main4" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_questions_main_4" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr4" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_questions_main_4" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="test5">
+      <RoutineSettingsComponent name="test5" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="test5" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_questions_mainpart_5" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_questions_mainpart_5" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$questions_test_main5" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_questions_main_5" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr5" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_questions_main_5" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="train_calibration_trial">
+      <RoutineSettingsComponent name="train_calibration_trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="train_calibration_trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <PolygonComponent name="calibration_square" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="white" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="white" valType="color" updates="constant" name="lineColor"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="calibration_square" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.02, 0.02)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <MouseComponent name="mouse3" plugin="None">
+        <Param val="calibration_square" valType="list" updates="constant" name="clickable"/>
+        <Param val="" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="correct click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="mouse3" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="on click" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="set every repeat" name="saveParamsClickable"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+      <CodeComponent name="calibration_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="// Position calibration_square using width and height of window&amp;#10;var canvas = psychoJS.window.size;&amp;#10;var scaling = [&amp;#10;  canvas[0] &lt;= canvas[1]? 1: canvas[0] / canvas[1],&amp;#10;  canvas[1] &lt;= canvas[0]? 1: canvas[1] / canvas[0]&amp;#10;];&amp;#10;var newPos = [&amp;#10;    calibration_x * scaling[0],&amp;#10;    calibration_y * scaling[1]&amp;#10;];&amp;#10;console.log(newPos);&amp;#10;calibration_square.setPos(newPos);" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="// Hide webcam thumbnail if eyes are in validation box&amp;#10;if (webgazer.checkEyesInValidationBox() === true) {&amp;#10;  // If last time that eyes were outside of validation box was longer than &amp;#10;  // window.eyesReturnedDelay ago, hide thumbnail&amp;#10;  if (&amp;#10;    document.getElementById('webgazerFaceFeedbackBox').style.display != 'none' &amp;&amp;&amp;#10;    (new Date).getTime() &gt; window.eyesExitedTimestamp + window.eyesReturnedDelay&amp;#10;  ) {   &amp;#10;    document.getElementById('webgazerFaceFeedbackBox').style.display = 'none';&amp;#10;    document.getElementById('webgazerVideoFeed').style.display = 'none';&amp;#10;  }&amp;#10;} else {&amp;#10;    // Eyes outside of validation box; show thumbnail&amp;#10;    window.eyesExitedTimestamp = (new Date).getTime();&amp;#10;    document.getElementById('webgazerFaceFeedbackBox').style.display = 'block';&amp;#10;    document.getElementById('webgazerVideoFeed').style.display = 'block';&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="calibration_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="validation_train_trial">
+      <RoutineSettingsComponent name="validation_train_trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="validation_train_trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="validation_traintext" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="validation_traintext" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="На экране будут появляться девять точек. &amp;#10;Вам необходимо будет просто смотреть на центр каждой из них, пока она не пропадет.&amp;#10;На этом этапе не нужно будет никуда нажимать, старайтесь не двигать головой.&amp;#10;&amp;#10;Чтобы начать, нажмите пробел&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="validation_train_key_resp_2" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="validation_train_key_resp_2" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="validation_trial">
+      <RoutineSettingsComponent name="validation_trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="validation_trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="2.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <PolygonComponent name="val_dot" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="$(1.0000, 1.0000, 1.0000)" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="$(1.0000, 1.0000, 1.0000)" valType="color" updates="constant" name="lineColor"/>
+        <Param val="0" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="val_dot" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="circle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.03, 0.03)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <CodeComponent name="val_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="// place the dot: val_x, val_y are fractions of the window (same scheme as the calibration points)&amp;#10;var canvas = psychoJS.window.size;&amp;#10;var scaling = [&amp;#10;  canvas[0] &lt;= canvas[1] ? 1 : canvas[0] / canvas[1],&amp;#10;  canvas[1] &lt;= canvas[0] ? 1 : canvas[1] / canvas[0]&amp;#10;];&amp;#10;val_dot.setPos([val_x * scaling[0], val_y * scaling[1]]);&amp;#10;// remember where the dot is on the screen (px of the browser window) and the screen/window sizes&amp;#10;psychoJS.experiment.addData('val_target_px_x', Math.round(window.innerWidth / 2 + val_x * window.innerWidth));&amp;#10;psychoJS.experiment.addData('val_target_px_y', Math.round(window.innerHeight / 2 - val_y * window.innerHeight));&amp;#10;psychoJS.experiment.addData('win_inner_w', window.innerWidth);&amp;#10;psychoJS.experiment.addData('win_inner_h', window.innerHeight);&amp;#10;psychoJS.experiment.addData('screen_w', window.screen.width);&amp;#10;psychoJS.experiment.addData('screen_h', window.screen.height);&amp;#10;psychoJS.experiment.addData('pixel_ratio', window.devicePixelRatio);&amp;#10;psychoJS.experiment.addData('user_agent', navigator.userAgent);&amp;#10;gazeStart();" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="// save the gaze points of this dot into the column val_gaze&amp;#10;gazeStop('val_gaze');" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="val_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <EyetrackerValidationRoutine name="validation_thefirst">
+      <Param name="borderColor" updates="None" val="black" valType="color"/>
+      <Param name="borderWidth" updates="None" val="2" valType="num"/>
+      <Param name="colorSpace" updates="None" val="rgb" valType="str"/>
+      <Param name="cursorFillColor" updates="None" val="green" valType="color"/>
+      <Param name="disabled" updates="None" val="True" valType="bool"/>
+      <Param name="expandDur" updates="None" val="1" valType="num"/>
+      <Param name="expandScale" updates="None" val="1.5" valType="num"/>
+      <Param name="fillColor" updates="None" val="" valType="color"/>
+      <Param name="innerBorderColor" updates="None" val="black" valType="color"/>
+      <Param name="innerBorderWidth" updates="None" val="2" valType="num"/>
+      <Param name="innerFillColor" updates="None" val="green" valType="color"/>
+      <Param name="innerRadius" updates="None" val="0.0035" valType="num"/>
+      <Param name="movementAnimation" updates="None" val="True" valType="bool"/>
+      <Param name="movementDur" updates="None" val="1.0" valType="num"/>
+      <Param name="name" updates="None" val="validation_thefirst" valType="code"/>
+      <Param name="outerRadius" updates="None" val="0.01" valType="num"/>
+      <Param name="progressMode" updates="None" val="time" valType="str"/>
+      <Param name="randomisePos" updates="None" val="True" valType="bool"/>
+      <Param name="saveAsImg" updates="None" val="False" valType="bool"/>
+      <Param name="showResults" updates="None" val="True" valType="bool"/>
+      <Param name="targetDelay" updates="None" val="1.0" valType="num"/>
+      <Param name="targetDur" updates="None" val="1.5" valType="num"/>
+      <Param name="targetLayout" updates="None" val="NINE_POINTS" valType="str"/>
+      <Param name="targetPositions" updates="None" val="NINE_POINTS" valType="list"/>
+      <Param name="textColor" updates="None" val="auto" valType="color"/>
+      <Param name="units" updates="None" val="from exp settings" valType="str"/>
+    </EyetrackerValidationRoutine>
+    <EyetrackerCalibrationRoutine name="calibration_thefirst">
+      <Param name="borderColor" updates="None" val="black" valType="color"/>
+      <Param name="borderWidth" updates="None" val="2" valType="num"/>
+      <Param name="colorSpace" updates="None" val="hex" valType="str"/>
+      <Param name="customTarget" updates="None" val="" valType="code"/>
+      <Param name="disabled" updates="None" val="True" valType="bool"/>
+      <Param name="expandDur" updates="None" val="1" valType="num"/>
+      <Param name="expandScale" updates="None" val="1.5" valType="num"/>
+      <Param name="fillColor" updates="None" val="" valType="color"/>
+      <Param name="innerBorderColor" updates="None" val="black" valType="color"/>
+      <Param name="innerBorderWidth" updates="None" val="2" valType="num"/>
+      <Param name="innerFillColor" updates="None" val="green" valType="color"/>
+      <Param name="innerRadius" updates="None" val="0.0035" valType="num"/>
+      <Param name="movementAnimation" updates="None" val="True" valType="bool"/>
+      <Param name="movementDur" updates="None" val="1.0" valType="num"/>
+      <Param name="name" updates="None" val="calibration_thefirst" valType="code"/>
+      <Param name="outerRadius" updates="None" val="0.01" valType="num"/>
+      <Param name="progressMode" updates="None" val="time" valType="str"/>
+      <Param name="randomisePos" updates="None" val="True" valType="bool"/>
+      <Param name="targetDelay" updates="None" val="1.0" valType="num"/>
+      <Param name="targetDur" updates="None" val="1.5" valType="num"/>
+      <Param name="targetLayout" updates="None" val="NINE_POINTS" valType="str"/>
+      <Param name="textColor" updates="None" val="white" valType="color"/>
+      <Param name="units" updates="None" val="from exp settings" valType="str"/>
+      <Param name="useCustom" updates="None" val="False" valType="code"/>
+    </EyetrackerCalibrationRoutine>
+  </Routines>
+  <Flow>
+    <Routine name="begin"/>
+    <Routine name="train_instr"/>
+    <LoopInitiator loopType="TrialHandler" name="calibration_trials">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'calibration_x': -0.45, 'calibration_y': -0.45}, {'calibration_x': -0.15, 'calibration_y': -0.45}, {'calibration_x': 0.15, 'calibration_y': -0.45}, {'calibration_x': 0.45, 'calibration_y': -0.45}, {'calibration_x': -0.45, 'calibration_y': -0.15}, {'calibration_x': -0.15, 'calibration_y': -0.15}, {'calibration_x': 0.15, 'calibration_y': -0.15}, {'calibration_x': 0.45, 'calibration_y': -0.15}, {'calibration_x': -0.45, 'calibration_y': 0.15}, {'calibration_x': -0.15, 'calibration_y': 0.15}, {'calibration_x': 0.15, 'calibration_y': 0.15}, {'calibration_x': 0.45, 'calibration_y': 0.15}, {'calibration_x': -0.45, 'calibration_y': 0.45}, {'calibration_x': -0.15, 'calibration_y': 0.45}, {'calibration_x': 0.15, 'calibration_y': 0.45}, {'calibration_x': 0.45, 'calibration_y': 0.45}, {'calibration_x': -0.45, 'calibration_y': -0.45}, {'calibration_x': 0.45, 'calibration_y': -0.45}, {'calibration_x': 0.45, 'calibration_y': 0.45}, {'calibration_x': -0.45, 'calibration_y': 0.45}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="calibration_trials.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="code"/>
+      <Param name="name" updates="None" val="calibration_trials" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="train_calibration_trial"/>
+    <LoopTerminator name="calibration_trials"/>
+    <Routine name="validation_train_trial"/>
+    <LoopInitiator loopType="TrialHandler" name="val_loop">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'val_x': -0.3, 'val_y': -0.3}, {'val_x': -0.3, 'val_y': 0}, {'val_x': -0.3, 'val_y': 0.3}, {'val_x': 0, 'val_y': -0.3}, {'val_x': 0, 'val_y': 0}, {'val_x': 0, 'val_y': 0.3}, {'val_x': 0.3, 'val_y': -0.3}, {'val_x': 0.3, 'val_y': 0}, {'val_x': 0.3, 'val_y': 0.3}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="validation_trials.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="code"/>
+      <Param name="name" updates="None" val="val_loop" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="validation_trial"/>
+    <LoopTerminator name="val_loop"/>
+    <Routine name="train_instr_main"/>
+    <Routine name="train_main"/>
+    <LoopInitiator loopType="TrialHandler" name="trials_train_test">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'question_test_testt': 'Вопрос 1. Какие особенности Мещёрского края упоминаются в тексте?\n\n1) Горы, водопады и густые тропические заросли\n2) Леса, луга и прозрачный воздух\n3) Широкие реки, песчаные пляжи и виноградники\n4) Болота, скалы и ледники', 'corr': 2}, {'question_test_testt': 'Вопрос 2. С картинами какого художника сравнивает автор Мещёрский край?\n\n1) С картинами Шишкина\n2) С картинами Левитана\n3) С картинами Айвазовского\n4) С картинами Васнецова', 'corr': 2}, {'question_test_testt': 'Вопрос 3. Чем, по словам автора, пахнут стога в Мещёрском крае?\n\n1) Свежей травой и росой\n2) Дымом и костром\n3) Сухим и теплым сеном\n4) Цветами и медом', 'corr': 3}, {'question_test_testt': 'Вопрос 4. В каком месяце автор ночевал в стогах, когда трава на рассвете покрывается инеем?\n\n1) В сентябре\n2) В октябре\n3) В ноябре\n4) В августе', 'corr': 2}, {'question_test_testt': 'Вопрос 5. Как автор описывает ночь, проведенную в стогу?\n\n1) Он спал на открытом воздухе под звездами и мерз всю ночь\n2) Он вырыл в сене глубокую нору и спал в стогу, будто в запертой комнате\n3) Он спал в палатке рядом со стогом\n4) Он не смог уснуть из-за холодного дождя и ветра', 'corr': 2}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="test_questions.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="sequential" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="code"/>
+      <Param name="name" updates="None" val="trials_train_test" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="train_test"/>
+    <LoopTerminator name="trials_train_test"/>
+    <Routine name="instr_main"/>
+    <LoopInitiator loopType="TrialHandler" name="trials_in_main_task">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'text': 'Впервые я попал в Мещорский край с севера, из Владимира. За Гусем-Хрустальным, на тихой станции Тума, я пересел на поезд узкоколейки. Это был поезд времен Стефенсона. Паровоз, похожий на самовар, свистел детским фальцетом. У паровоза было обидное прозвище: «мерин». Он и вправду был похож на старого мерина. На закруглениях он кряхтел и останавливался. Пассажиры выходили покурить. Лесное безмолвие стояло вокруг задыхающегося «мерина». Запах дикой гвоздики, нагретой солнцем, наполнял вагоны. Пассажиры с вещами сидели на площадках – вещи в вагон не влезали. Изредка в пути с площадки на полотно начинали вылетать мешки, корзины, плотничьи пилы, а за вещами выскакивал и их обладатель, нередко довольно древняя старуха.', 'time_imagge': 7, 'imageperif': 'main_incongruence_incorrect1.jpg', 'questions_test_main1': 'Вопрос 1. Откуда автор впервые попал в Мещёрский край?\n1) С юга, из Рязани\n2) С севера, из Владимира\n3) С запада, из Москвы\n4) С востока, из Казани\n', 'corr1': 2, 'questions_test_main2': 'Вопрос 2. На какой станции автор пересел на поезд узкоколейки?\n1) На станции Гусь-Хрустальный\n2) На станции Мещёра\n3) На станции Владимир\n4) На станции Тума', 'corr2': 4, 'questions_test_main3': 'Вопрос 3. Какое прозвище было у паровоза?\n1) «Самовар»\n2) «Мерин»\n3) «Фальцет»\n4) «Слон»\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. Как автор описывает звук, который издавал паровоз?\n1) Он гудел низким басом\n2) Он свистел детским фальцетом\n3) Он молчал всю дорогу\n4) Он скрипел, как несмазанное колесо\n', 'corr4': 2, 'questions_test_main5': 'Вопрос 5. Что происходило с вещами пассажиров?\n1) Их аккуратно складывали в багажный вагон \n2) Их часто забывали на станции Тума\n3) Он не влезали в вагон\n4) Их перевозили отдельно\n', 'corr5': 3, 'condition': 'incongr_incorrect'}, {'text': 'Чтобы не заблудиться в лесах, надо знать приметы. Находить приметы или самим создавать их – очень увлекательное занятие. Мир примет бесконечно разнообразен. Бывает очень радостно, когда одна и та же примета сохраняется в лесах год за годом – каждую осень встречаешь все тот же огненный куст рябины за Лариным прудом или все ту же зарубку, сделанную тобой на сосне. С каждым летом зарубка все сильнее заплывает твердой золотистой смолой. Приметы на дорогах – это не главные приметы. Настоящими приметами считаются те, которые определяют погоду и время. Примет так много, что о них можно было бы написать целую книгу.', 'time_imagge': 15, 'imageperif': 'main_incongruence_incorrect2.jpg', 'questions_test_main1': 'Вопрос 1. Что, по словам автора, надо знать, чтобы не заблудиться в лесах?\n1) Приметы\n2) Карту местности\n3) Виды деревьев\n4) Направление ветра\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. Какое занятие автор называет очень увлекательным?\n1) Читать книги о природе\n2) Собирать грибы и ягоды\n3) Находить приметы или самим создавать их\n4) Рисовать лесные пейзажи\n', 'corr2': 3, 'questions_test_main3': 'Вопрос 3. Какая примета, по примеру автора, сохраняется в лесах год за годом?\n1) Все тот же муравейник у ручья\n2) Все тот же огненный куст рябины\n3) Все та же тропинка к озеру\n4) Все тот же старый дуб на опушке\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. Что происходит с зарубкой на сосне с каждым летом?\n1) Она становится все более заметной\n2) Она зарастает мхом\n3) Она заплывает смолой\n4) Она постепенно исчезает\n', 'corr4': 3, 'questions_test_main5': 'Вопрос 5. Какие приметы автор считает настоящими?\n1) Приметы на дорогах\n2) Те, которые указывают на близость жилья\n3) Те, которые определяют погоду и время\n4) Те, которые связаны с поведением птиц\n', 'corr5': 3, 'condition': 'incongr_incorrect'}, {'text': 'В городах приметы нам не нужны. Огненную рябину заменяет эмалированная синяя табличка с названием улицы. Время узнается не по высоте солнца, не по положению созвездий и даже не по петушиным крикам, а по часам. Предсказания погоды передаются по радио. В городах большинство наших природных инстинктов погружается в спячку. Но стоит провести две-три ночи в лесу, и снова обостряется слух, зорче делается глаз, тоньше обоняние. Приметы связаны со всем: с цветом неба, с росой и туманами, окриком птиц и яркостью звездного света. В приметах заключено много точного знания и поэзии. Есть приметы простые и сложные. Самая простая примета – это дым костра. То он подымается столбом к небу, спокойно струится вверх, выше самых высоких ив, то стелется туманом по траве, то мечется вокруг огня.', 'time_imagge': 9, 'imageperif': 'main_incongruence_incorrect3.jpg', 'questions_test_main1': 'Вопрос 1. Чем в городах заменяет огненную рябину как примету?\n1) Номером дома\n2) Табличкой с названием улицы\n3) Указателем на перекрёстке\n4) Картами улиц\n', 'corr1': 2, 'questions_test_main2': 'Вопрос 2. Как в городах узнают время?\n1) По звону колоколов\n2) По положению созвездий\n3) По петушиным крикам\n4) По часам\n', 'corr2': 4, 'questions_test_main3': 'Вопрос 3. Что, по словам автора, происходит с большинством природных инстинктов в городах?\n1) Они обостряются\n2) Они погружаются в спячку\n3) Они отмирают навсегда\n4) Они заменяются новыми навыками\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. Что происходит с человеком после двух-трёх ночей в лесу?\n1) Он начинает бояться темноты\n2) Он забывает городские привычки\n3) Снова обостряются органы чувств\n4) Он учится новым навыкам\n', 'corr4': 3, 'questions_test_main5': 'Вопрос 5. Какую примету автор называет самой простой?\n1) Дым костра\n2) Росу и туманы\n3) Направление роста мха\n4) Яркость звёздного света\n', 'corr5': 1, 'condition': 'incongr_incorrect'}, {'text': 'Глядя на дым, можно определенно сказать, будет ли завтра дождь, ветер или снова, как сегодня, солнце подымется в глубокой тишине, в синих прохладных туманах. Безветрие и теплоту предсказывает и вечерняя роса. Она бывает такой обильной, что даже блестит ночью, отражая свет звезд. И чем обильнее роса, тем жарче будет завтрашний день. Это все очень несложные приметы. Но есть приметы сложные и точные. Иногда небо вдруг кажется очень высоким, а горизонт сжимается, кажется близким, до горизонта как будто не больше километра. Это признак будущей ясной погоды. Иногда в безоблачный день вдруг перестает брать рыба. Реки и озера мертвеют, как будто из них навсегда ушла жизнь. Это верный признак близкого и длительного ненастья.', 'time_imagge': 10, 'imageperif': 'main_incongruence_incorrect4.jpg', 'questions_test_main1': 'Вопрос 1. Что можно определить, глядя на дым?\n1) Будет ли завтра дождь или ветер \n2) Сколько времени осталось до заката\n3) Насколько близко находится жильё\n4) Какая температура будет завтра\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. Что предсказывает обильная вечерняя роса?\n1) Близкий дождь\n2) Безветрие и теплоту\n3) Сильный ветер\n4) Заморозки\n', 'corr2': 2, 'questions_test_main3': 'Вопрос 3. Чем обильнее роса, тем...\n1) Холоднее будет ночь\n2) Холоднее будет завтрашний день\n3) Жарче будет завтрашний день\n4) Сильнее будет ветер\n', 'corr3': 3, 'questions_test_main4': 'Вопрос 4. Какое изменение неба автор называет признаком будущей ясной погоды?\n1) Небо кажется очень высоким\n2) Небо покрывается облаками\n3) Небо становится багровым\n4) Небо темнеет быстрее\n', 'corr4': 1, 'questions_test_main5': 'Вопрос 5. Что считается верным признаком близкого и длительного ненастья?\n1) Утренний туман над рекой\n2) Обильная роса на траве\n3) Перестает брать рыба\n4) Дым костра стелется по траве\n', 'corr5': 3, 'condition': 'incongr_incorrect'}, {'text': 'По карте можно странствовать так же, как по земле, но потом, когда попадаешь на эту настоящую землю, сразу же сказывается знание карты – уже не бродишь вслепую и не тратишь времени на пустяки. На карте Мещорского края внизу, в самом дальнем углу, на юге, показан изгиб большой полноводной реки. Это Ока. К северу от Оки тянется лесистая и болотистая низина, к югу – давно обжитые, населенные рязанские земля. Ока течет по рубежу двух совершенно разных, очень непохожих пространств. Рязанские земли хлебные, желтые от ржаных полей, кудрявые от яблоневых садов. Околицы рязанских деревень часто сливаются друг с другом, деревни разбросаны густо, и нет такого места, откуда бы не была видна на горизонте одна, а то и две-три еще уцелевшие колокольни. Вместо лесов по склонам логов шумят березовые рощи.', 'time_imagge': 7, 'imageperif': 'main_congruence_incorrect1.jpg', 'questions_test_main1': 'Вопрос 1. Что, по словам автора, даёт знание карты, когда попадаешь на настоящую землю?\n1) Позволяет быстрее, чем по приметам, добраться до дома\n2) Помогает не бродить влепую\n3) Заменяет умение читать приметы\n4) Помогает найти реки\n', 'corr1': 2, 'questions_test_main2': 'Вопрос 2. Какая река показана внизу карты, в самом дальнем южном углу?\n1) Волга\n2) Дон\n3) Ока\n4) Клязьма\n', 'corr2': 3, 'questions_test_main3': 'Вопрос 3. Что тянется к северу от Оки?\n1) Хлебные поля и яблоневые сады\n2) Лесистая и болотистая низина\n3) Густо разбросанные деревни\n4) Хвойные леса\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. Какими автор описывает рязанские земли к югу от Оки?\n1) Болотистыми и лесистыми\n2) Гористыми и скалистыми Кудрявыми от яблоневых садов\n3) Пустынными и безлюдными\n4) Кудрявыми от яблоневых садов \n', 'corr4': 4, 'questions_test_main5': 'Вопрос 5. Что шумит по склонам логов вместо лесов?\n1) Березовые рощи\n2) Сосновые боры\n3) Дубравы\n4) Ольховые заросли\n', 'corr5': 1, 'condition': 'congr_incorrect'}, {'text': 'К востоку от Боровых озер лежат громадные мещорские болота – «мшары» или «омшары». Это заросшие в течение тысячелетий озера. Они занимают площадь в триста тысяч гектаров. Когда стоишь среди такого болота, то по горизонту ясно виден бывший высокий берег озера – «материк» – с его густым сосновым лесом. Кое-где на мшарах видны песчаные бугры, поросшие сосняком и папоротником, – бывшие острова. Местные жители до сих пор так и зовут эти бугры «островами». На «островах» ночуют лоси. Как-то в конце сентября мы шли мшарами к Поганому озеру. Озеро было таинственное. Бабы рассказывали, что по его берегам растут клюква величиной с орех и поганые грибы «чуть поболее телячьей головы». От этих грибов озеро и получило свое название. ', 'time_imagge': 15, 'imageperif': 'main_congruence_incorrect2.jpg', 'questions_test_main1': 'Вопрос 1. Как называются громадные мещёрские болота к востоку от Боровых озёр?\n1) «Мшары» или «омшары»\n2) «Поганые озёра»\n3) «Материки»\n4) «Острова»\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. Чем, по словам автора, являются мшары?\n1) Заброшенными торфяными разработками\n2) Заросшими озёрами\n3) Искусственно осушенными землями\n4) Бывшими пастбищами\n', 'corr2': 2, 'questions_test_main3': 'Вопрос 3. Какую площадь занимают мещёрские болота?\n1) Триста гектаров\n2) Три тысячи гектаров\n3) Триста тысяч гектаров\n4) Три миллиона гектаров\n', 'corr3': 3, 'questions_test_main4': 'Вопрос 4. Как местные жители называют песчаные бугры на мшарах?\n1) «Материками»\n2) «Островами»\n3) «Мшарами»\n4) «Бугорками»\n', 'corr4': 2, 'questions_test_main5': 'Вопрос 5. Почему озеро получило название «Поганое»?\n1) Из-за тёмной и мутной воды\n2) Из-за обилия болотных птиц\n3) Из-за растущих по берегам грибов \n4) Из-за того, что в нём не водится рыба\n', 'corr5': 3, 'condition': 'congr_incorrect'}, {'text': 'Черное озеро было налито вровень с берегами. Казалось, стоит подуть ветру или усилиться дождю, и вода затопит мшары и нас вместе с палаткой, и мы никогда не выйдем из этих низких, угрюмых пустошей. Всю ночь мшары дышали запахом мокрого мха, коры, черных коряг. К утру дождь прошел. Серое небо низко провисало над головой. От того, что облака почти касались верхушек берез, на земле было тихо и тепло. Слой облаков был очень тонок – сквозь него просвечивало солнце. Мы свернули палатку, взвалили на себя рюкзаки и пошли. Идти было трудно. Прошлым летом по мшарам прошел низовой пожар. Корни берез и ольхи подгорели, деревья свалились, и мы каждую минуту должны были перелезать через большие завалы. ', 'time_imagge': 9, 'imageperif': 'main_congruence_incorrect3.jpg', 'questions_test_main1': 'Вопрос 1. Каким было Чёрное озеро?\n1) Оно почти пересохло\n2) Оно было налито вровень с берегами\n3) Оно было глубоко под землёй\n4) Оно было покрыто толстым слоем льда\n', 'corr1': 2, 'questions_test_main2': 'Вопрос 2. Чего опасались путники, глядя на озеро?\n1) Что на них нападут дикие звери\n2) Что они заблудятся в лесу\n3) Что вода затопит их\n4) Что начнётся сильный мороз\n', 'corr2': 3, 'questions_test_main3': 'Вопрос 3. Чем дышали мшары всю ночь?\n1) Запахом мокрого мха, коры и чёрных коряг\n2) Запахом дыма от костра, пеньков и горелого дерева\n3) Запахом дикой гвоздики, влаги и мокрой шерсти\n4) Запахом скошенного сена\n', 'corr3': 1, 'questions_test_main4': 'Вопрос 4. Каким было утро после дождя?\n1) Ярким и солнечным\n2) Тихим и теплым\n3) Холодным и ветреным\n4) Туманным и морозным\n', 'corr4': 2, 'questions_test_main5': 'Вопрос 5. Почему идти было трудно?\n1) Было очень скользко после дождя\n2) Рюкзаки были слишком тяжёлыми 3) Тропа извивалась и шла в гору\n4) Приходилось перелезать через завалы \n', 'corr5': 4, 'condition': 'congr_incorrect'}, {'text': 'Темнело быстро, по-осеннему. Мы не остались ночевать на «острове», а пошли мшарами в сторону «материка» – лесистого берега болота. Идти в темноте по завалам было невыносимо трудно. Каждые десять минут мы проверяли направление по фосфорному компасу и только к полночи выбрались на твердую землю, в леса, наткнулись на заброшенную дорогу и поздней ночью дошли по ней к озеру Сегден, где жил наш общий приятель Кузьма Зотов, кроткий, больной человек, рыбак и колхозник. Я рассказал всю эту историю, в которой нет ничего особенного, только затем, чтобы дать хотя бы отдаленное понятие о том, что представляют собой мещорские болота – мшары.', 'time_imagge': 10, 'imageperif': 'main_congruence_incorrect4.jpg', 'questions_test_main1': 'Вопрос 1. Как быстро темнело?\n1) Медленно, по-летнему\n2) Медленно, по-осеннему\n3) Быстро, по-осеннему\n4) Внезапно, по-летнему\n', 'corr1': 3, 'questions_test_main2': 'Вопрос 2. Куда путники пошли вместо того, чтобы остаться ночевать на «острове»?\n1) В сторону лесистого берега болота\n2) Обратно к Чёрному озеру\n3) К ближайшей деревне\n4) К Поганому озеру\n', 'corr2': 1, 'questions_test_main3': 'Вопрос 3. Как путники проверяли направление в темноте?\n1) По звёздам\n2) По компасу\n3) По мху на деревьях\n4) По зарубкам на соснах\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. Когда путники выбрались на твёрдую землю?\n1) К вечеру\n2) К утру\n3) На рассвете\n4) К полуночи\n', 'corr4': 4, 'questions_test_main5': 'Вопрос 5. Кто такой Кузьма Зотов?\n1) Старый охотник и проводник\n2) Приятель рассказчика, владелец лодочной станции\n3) Лесник, живший на «острове»\n4) Рыбак и колхозник\n', 'corr5': 4, 'condition': 'congr_incorrect'}, {'text': 'Жилинский провел в Мещоре множество каналов. Сейчас каналы эти заглохли и заросли болотными травами. В них гнездятся утки, живут ленивые лини и верткие вьюны. Каналы эти очень живописны. Они уходят в глубь лесов. Заросли свисают над водой темными арками. Кажется, что каждый канал ведет в таинственные места. По каналам, особенно весною, можно пробираться в легком челне на десятки километров. Сладковатый запах водяных лилий смешан с запахом смолы. Иногда высокие камыши перегораживают каналы сплошными плотинами. По берегам растет белокрыльник. Листья его немного похожи на листья ландыша, но на одном листе прорисована широкая белая полоса, и издали кажется, что это цветут громадные снежные цветы.', 'time_imagge': 7, 'imageperif': 'main_incongruence_correct1.jpg', 'questions_test_main1': 'Вопрос 1. Что сделал Жилинский в Мещёре?\n1) Посадил сосновые боры\n2) Проложил узкоколейку\n3) Построил плотины на реках\n4) Провёл каналы\n', 'corr1': 4, 'questions_test_main2': 'Вопрос 2. Что сейчас произошло с каналами?\n1) Их расширили и углубили\n2) Они заросли болотными травами\n3) По ним ходят крупные суда\n4) Их засыпали и застроили\n', 'corr2': 3, 'questions_test_main3': 'Вопрос 3. Кто гнездится и живёт в каналах?\n1) Цапли и журавли\n2) Бобры и выдры Утки и вьюны\n3) Утки и вьюны\n4) Лоси и кабаны\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. На что похожи заросли над водой в каналах?\n1) На зелёные шатры\n2) На тёмные арки\n3) На маленькие колонны\n4) На высокие стены\n', 'corr4': 2, 'questions_test_main5': 'Вопрос 5. На что похожи листья белокрыльника?\n1) На листья ландыша\n2) На листья кувшинки с жёлтыми лепестками\n3) На узкие иглы камыша\n4) На резные листья папоротника\n', 'corr5': 1, 'condition': 'incongr_correct'}, {'text': 'Папоротник, ежевика, хвощи и мох наклоняются с берегов. Если задеть рукой или веслом за космы мха, из него вылетает густым облаком яркая изумрудная пыль – споры кукушкиного льна. Розовый кипрей цветет невысокими стенами. Оливковые жуки-плавунцы ныряют в воде и нападают на стаи мальков. Иногда приходится тащить челн волоком по мелкой воде. Тогда плавунцы до крови кусают ноги. Тишина нарушается только звоном комаров и всплесками рыб. Плавание всегда приводит к неизвестной цели – к лесному озеру или к лесной реке, несущей чистую воду над хрящеватым дном. На берегах этих рек в глубоких норах живут водяные крысы. Есть крысы, совершенно седые от старости.', 'time_imagge': 15, 'imageperif': 'main_incongruence_correct2.jpg', 'questions_test_main1': 'Вопрос 1. Что вылетает из мха, если задеть его рукой или веслом?\n1) Споры кукушкиного льна\n2) Рой мелких мошек\n3) Капли болотной воды\n4) Сухие листья папоротника\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. Как цветёт розовый кипрей?\n1) Высокими деревьями\n2) Невысокими стенами\n3) Редкими одиночными цветами\n4) Сплошным ковром у самой воды\n', 'corr2': 2, 'questions_test_main3': 'Вопрос 3. Что делают оливковые жуки-плавунцы?\n1) Сидят на листьях лилий\n2) Строят гнёзда в камышах\n3) Ныряют в воде и нападают на стаи мальков\n4) Питаются болотными травами\n', 'corr3': 3, 'questions_test_main4': 'Вопрос 4. Чем нарушается тишина во время плавания?\n1) Криками птиц и шумом ветра\n2) Скрипом вёсел и плеском волн \n3) Звоном комаров и всплесками рыб \n4) Голосами людей на берегу\n', 'corr4': 3, 'questions_test_main5': 'Вопрос 5. Кто живёт в глубоких норах на берегах лесных рек?\n1) Бобры\n2) Норки Водяные крысы\n3) Выдры\n4) Водяные крысы\n', 'corr5': 4, 'condition': 'incongr_correct'}, {'text': 'Если тихо следить за норой, то можно увидеть, как крыса ловит рыбу. Она выползает из норы, ныряет очень глубоко и выплывает со страшным шумом. На широких водяных кругах качаются желтые кувшинки. Во рту крыса держит серебряную рыбу и плывет с ней к берегу. Когда рыба бывает больше крысы, борьба длится долго, и крыса вылезает на берег усталая, с красными от злости глазами. Чтобы легче было плавать, водяные крысы отгрызают длинный стебель куги и плавают, держа его в зубах. Стебель куги полон воздушных ячеек. Он прекрасно держит на воде даже не такую тяжесть, как крыса... Жилинский пытался осушить болота Мещоры. Из этой затеи ничего не вышло. ', 'time_imagge': 9, 'imageperif': 'main_incongruence_correct3.jpg', 'questions_test_main1': 'Вопрос 1. Что можно увидеть, если тихо следить за норой водяной крысы?\n1) Как крыса строит нору\n2) Как крыса вылезает, чтобы покормить детёнышей\n3) Как крыса ловит рыбу\n4) Как крыса спит в норе\n', 'corr1': 3, 'questions_test_main2': 'Вопрос 2. Как крыса выплывает из воды?\n1) Совершенно бесшумно\n2) Со страшным шумом\n3) Медленно и осторожно\n4) С громким свистом\n', 'corr2': 2, 'questions_test_main3': 'Вопрос 3. Как выглядит крыса, когда вылезает на берег после долгой борьбы с крупной рыбой?\n1) Весёлая и довольная\n2) Испуганная и дрожащая\n3) Усталая, с красными глазами\n4) Мокрая и замёрзшая\n', 'corr3': 3, 'questions_test_main4': 'Вопрос 4. Зачем водяные крысы отгрызают длинный стебель куги?\n1) Чтобы легче было плавать\n2) Чтобы построить из него гнездо\n3) Чтобы кормить им детёнышей\n4) Чтобы визуально увеличиться в размерах\n', 'corr4': 1, 'questions_test_main5': 'Вопрос 5. Чем закончилась попытка Жилинского осушить болота Мещёры?\n1) Болота были успешно осушены\n2) Болота превратились в поля\n3) Из этой затеи ничего не вышло\n4) Осушение ещё продолжается\n', 'corr5': 3, 'condition': 'incongr_correct'}, {'text': 'Мещора – остаток лесного океана. Мещорские леса величественны, как кафедральные соборы. Даже старый профессор, ничуть не склонный к поэзии, написал в исследовании о Мещорском крае такие слова: «Здесь в могучих сосновых борах так светло, что на сотни шагов вглубь видно пролетающую птицу». По сухим сосновым борам идешь, как по глубокому дорогому ковру, – на километры земля покрыта сухим, мягким мхом. В просветах между соснами косыми срезами лежит солнечный свет. Стаи птиц со свистом и легким шумом разлетаются в стороны. В ветер леса шумят. Гул проходит по вершинам сосен, как волны. Одинокий самолет, плывущий на головокружительной высоте, кажется миноносцем, наблюдаемым со дна моря.', 'time_imagge': 10, 'imageperif': 'main_incongruence_correct4.jpg', 'questions_test_main1': 'Вопрос 1. Чем, по словам автора, является Мещёра?\n1) Остатком лесного океана\n2) Бывшим болотом\n3) Заповедным космическим полем\n4) Искусственно созданным парком\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. С чем автор сравнивает мещёрские леса?\n1) С высокими стенами\n2) С кафедральными соборами\n3) С горными вершинами\n4) С старыми университетами\n', 'corr2': 2, 'questions_test_main3': 'Вопрос 3. Что написал старый профессор в исследовании о Мещёрском крае?\n1) Что в могучих сосновых борах очень светло\n2) Что леса здесь непроходимы и темны\n3) Что здесь нет ничего особенного\n4) Что сосны достигают небывалой высоты\n', 'corr3': 1, 'questions_test_main4': 'Вопрос 4. Как автор описывает землю в сухих сосновых борах?\n1) Она покрыта мягким мхом\n2) О на поросшая густой травой\n3) Она болотистая и вязкая\n4) Она песчаная и каменистая\n', 'corr4': 1, 'questions_test_main5': 'Вопрос 5. С чем автор сравнивает одинокий самолёт, плывущий на головокружительной высоте?\n1) С птицей в небе\n2) С яркой звездой\n3) С миноносцем яркой звездой\n4) С облаком\n', 'corr5': 3, 'condition': 'incongr_correct'}, {'text': 'Кроме сосновых лесов, мачтовых и корабельных, есть леса еловые, березовые и редкие пятна широколиственных лип, вязов и дубов. В дубовых перелесках нет дорог. Они непроезжи и опасны из-за муравьев. В знойный день пройти через дубовую заросль почти невозможно: через минуту все тело, от пяток до головы, покроют рыжие злые муравьи с сильными челюстями. В дубовых зарослях бродят безобидные медведи-муравьятники. Они расковыривают старые пни и слизывают муравьиные яйца. Леса в Мещоре разбойничьи, глухие. Нет большего отдыха и наслаждения, чем идти весь день по этим лесам, по незнакомым дорогам к какому-нибудь дальнему озеру.', 'time_imagge': 7, 'imageperif': 'main_congruence_correct4.jpg', 'questions_test_main1': 'Вопрос 1. Какие леса, кроме сосновых, упоминаются в отрывке?\n1) Еловые, берёзовые и широколиственные\n2) Только еловые \n3) Только берёзовые и осиновые\n4) Кедровые и пихтовые\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. Почему дубовые перелески непроезжи и опасны?\n1) Из-за муравьёв\n2) Из-за болот и топей\n3) Из-за буреломов\n4) Из-за диких зверей\n', 'corr2': 1, 'questions_test_main3': 'Вопрос 3. Что происходит с человеком, который в знойный день пытается пройти через дубовую заросль?\n1) Он промокает от росы\n2) Его тело покрывают рыжие муравьи\n3) Он задыхается от пыли\n4) Он с трудом пробирается через густую траву\n', 'corr3': 2, 'questions_test_main4': 'Вопрос 4. Чем питаются медведи-муравьятники в дубовых зарослях?\n1) Жёлудями \n2) Мёдом пчёл и муравьями\n3) Муравьиными яйцами\n4) Ягодами и грибами\n', 'corr4': 3, 'questions_test_main5': 'Вопрос 5. Что автор называет наибольшим отдыхом и наслаждением?\n1) Ночлег в стогу\n2) Наблюдение за водяными крысами\n3) Плавание по каналам на челне\n4) Идти по лесам к озеру\n', 'corr5': 4, 'condition': 'congr_correct'}, {'text': 'Путь в лесах – это километры тишины, безветрия. Это грибная прель, осторожное перепархивание птиц. Это липкие маслюки, облепленные хвоей, жесткая трава, холодные белые грибы, земляника, лиловые колокольчики на полянах, дрожь осиновых листьев, торжественный свет и, наконец, лесные сумерки, когда из мхов тянет сыростью и в траве горят светляки. Закат тяжело пылает на кронах деревьев, золотит их старинной позолотой. Внизу, у подножия сосен, уже темно и глухо. Бесшумно летают и как будто заглядывают в лицо летучие мыши. Какой-то непонятный звон слышен в лесах – звучание вечера, догоревшего дня. А вечером блеснет наконец озеро, как черное, косо поставленное зеркало. ', 'time_imagge': 15, 'imageperif': 'main_congruence_correct2.jpg', 'questions_test_main1': 'Вопрос 1. Чем автор называет путь в лесах?\n1) Километрами тишины и безветрия\n2) Бесконечной дорогой домой\n3) Испытанием на выносливость\n4) Путём к неизведанной жизни\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. Какие грибы упоминаются в отрывке?\n1) Только белые грибы\n2) Рыжики и подберёзовики\n3) Только опята на пнях\n4) Маслюки и белые грибы\n', 'corr2': 4, 'questions_test_main3': 'Вопрос 3. Что происходит с кронами деревьев на закате?\n1) Они становятся тёмными и мрачными\n2) Они шумят под ветром\n3) Они покрываются росой\n4) Закат золотит кроны\n', 'corr3': 4, 'questions_test_main4': 'Вопрос 4. Какие звуки слышны в лесах вечером?\n1) Только пение птиц\n2) Какой-то непонятный звон\n3) Гул далёкого поезда\n4) Крики лесных зверей\n', 'corr4': 2, 'questions_test_main5': 'Вопрос 5. Как выглядит озеро вечером?\n1) Оно светится серебристым светом\n2) Оно блеснёт, как косо поставленное зеркало\n3) Оно покрыто туманом\n4) Оно кажется бескрайним морем\n', 'corr5': 2, 'condition': 'congr_correct'}, {'text': 'Мещоре почти у всех озер вода разного цвета. Больше всего озер с черной водой. В иных озерах (например, в Черненьком) вода напоминает блестящую тушь. Трудно, не видя, представить себе этот насыщенный, густой цвет. И вместе с тем вода в этом озере, также как и в Черном, совершенно прозрачная. Этот цвет особенно хорош осенью, когда на черную воду слетают желтые и красные листья берез и осин. Они устилают воду так густо, что челн шуршит по листве и оставляет за собой блестящую черную дорогу. Но этот цвет хорош и летом, когда белые лилии лежат на воде, как на необыкновенном стекле. Черная вода обладает великолепным свойством отражения: трудно отличить настоящие берега от отраженных, настоящие заросли – от их отражения в воде.', 'time_imagge': 9, 'imageperif': 'main_congruence_correct3.jpg', 'questions_test_main1': 'Вопрос 1. Какого цвета вода бывает в озёрах Мещёры?\n1) Вода во всех озёрах одинаковая\n2) Вода разного цвета\n3) Только голубая и прозрачная\n4) Только зелёная от водорослей\n', 'corr1': 2, 'questions_test_main2': 'Вопрос 2. Что напоминает вода в озере Черненьком?\n1) Блестящую тушь\n2) Расплавленное серебро\n3) Мутную глину\n4) Тёмное стекло с трещинами\n', 'corr2': 1, 'questions_test_main3': 'Вопрос 3. Каким цвет воды в озере Черненьком особенно хорош?\n1) Зимой\n2) Весной\n3) Осенью\n4) В пасмурный дождливый день\n', 'corr3': 3, 'questions_test_main4': 'Вопрос 4. Что происходит с челном, когда он плывёт по густо устилающим воду листьям?\n1) Он останавливается\n2) Он переворачивается\n3) Он шуршит по листве\n4) Он движется совершенно бесшумно\n', 'corr4': 3, 'questions_test_main5': 'Вопрос 5. Каким свойством, по словам автора, обладает чёрная вода?\n1) Она быстро нагревается\n2) Она отпугивает рыбу\n3) Она приковывает взгляд\n4) Она хорошо отражает\n', 'corr5': 4, 'condition': 'congr_correct'}, {'text': 'Между лесами и Окой тянутся широким поясом заливные луга. В сумерки луга похожи на море. Как в море, садится солнце в травы, и маяками горят сигнальные огни на берегу Оки. Так же как в море, над лугами дуют свежие ветры, и высокое небо опрокинулось бледной зеленеющей чашей. В лугах тянется на много километров старое русло Оки. Его зовут Прорвой. Это заглохшая, глубокая и неподвижная река с крутыми берегами. Берега заросли высокими, старыми, в три обхвата, осокорями, столетними ивами, шиповником, зонтичными травами и ежевикой. Один плес на этой реке мы назвали «Фантастической Прорвой», потому что нигде и никто из нас не видел таких огромных, в два человеческих роста, репейников, голубых колючек, такой высокой медуницы и конского щавеля, и таких исполинских грибов-дождевиков, как на этом плесе.', 'time_imagge': 10, 'imageperif': 'main_congruence_correct1.jpg', 'questions_test_main1': 'Вопрос 1. Что тянется широким поясом между лесами и Окой?\n1) Заливные луга\n2) Песчаные дюны \n3) Болота-мшары\n4) Сосновые боры\n', 'corr1': 1, 'questions_test_main2': 'Вопрос 2. На что похожи луга в сумерки?\n1) На море\n2) На бескрайнее поле\n3) На горную долину\n4) На океан\n', 'corr2': 1, 'questions_test_main3': 'Вопрос 3. Как называется старое русло Оки, тянущееся по лугам?\n1) Прорва\n2) Мшара\n3) Сегден\n4) Тума\n', 'corr3': 1, 'questions_test_main4': 'Вопрос 4. Как автор описывает Прорву?\n1) Как быструю и шумную реку\n2) Как заглохшую, глубокую и неподвижную реку\n3) Как мелкий пересыхающий ручей\n4) Как широкий канал\n', 'corr4': 2, 'questions_test_main5': 'Вопрос 5. Почему один плёс на этой реке назвали «Фантастической Прорвой»?\n1) Из-за необычного цвета воды\n2) Из-за частых туманов\n3) Из-за огромных репейников и грибов-дождевиков\n4) Из-за большого количества рыбы\n', 'corr5': 3, 'condition': 'congr_correct'}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="main_text_quest.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="code"/>
+      <Param name="name" updates="None" val="trials_in_main_task" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="preinstr"/>
+    <Routine name="main_calibration"/>
+    <Routine name="reading"/>
+    <Routine name="test"/>
+    <Routine name="test2"/>
+    <Routine name="test3"/>
+    <Routine name="test4"/>
+    <Routine name="test5"/>
+    <LoopTerminator name="trials_in_main_task"/>
+    <Routine name="end"/>
+  </Flow>
+</PsychoPy2experiment>
